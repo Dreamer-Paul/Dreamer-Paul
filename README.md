@@ -8,6 +8,10 @@
 - 后端（PHP、Express、KoaJS、NodeJS、NestJS、MariaDB、PostgreSQL、Redis）
 - 其他（PS、AI、PR、Final Cut Pro、Motion）
 
-目前在做 [Memento](https://memento.paugram.com)，一个专门记录和整理对话的写作平台。自用 [Demo](https://memento.paul.ren) 在这，AI 功能将会陆续加入！
+失业中，是独立开发探索者，目前在做以下项目，欢迎试用与交流：
+
+- [Memento 忆瞬](https://memento.paugram.com) - 以记录对话为主要形式的 CMS 平台，目标尽可能还原当时的沟通场景，作为个人知识库。
+- [保罗小店](https://paul.ren/project/paul-shop) - 以售卖数字商品为目标的虚拟物品商城，支持同步更新的文本、文件和密钥池两种交付方案。
+- [Ingaze 影选](https://ingaze-official.paul.xin) - 向模特提供在线预览和选图功能的服务，方便摄影后续进行一键导图调色与后期。
 
 觉得我是一个有趣的人？那就前往 [我的小窝](https://paul.ren) 做做客吧！
